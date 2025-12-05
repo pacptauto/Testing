@@ -1,0 +1,201 @@
+[2025-11-25 11:01:55,590] [parts] [INFO] [] Test logs will be located at - /Users/dsathyakj/results/job_20251125111521329/win_jupiter_runlist
+
+[2025-11-25 11:02:00,965] [parts] [DEBUG] [] Finished collecting testcases
+[2025-11-25 11:02:03,357] [parts] [INFO] [] Test logs will be located at - /Users/dsathyakj/results/job_20251125111521329/win_jupiter_runlist
+
+[2025-11-25 11:02:03,361] [testbed] [DEBUG] [] Reclaiming setup information from state DB.
+[2025-11-25 11:02:03,362] [testbed] [DEBUG] [] Successfully retrieved existing setup information from state DB.
+[2025-11-25 11:02:03,363] [testbed] [DEBUG] [] Finished initializing resources of the testbed
+[2025-11-25 11:02:03,364] [testbed] [DEBUG] [] config resource has been set as DUT of the testbed
+[2025-11-25 11:02:03,365] [testbed] [INFO] [] Testbed initialized.
+[2025-11-25 11:02:03,365] [parts] [INFO] [] Update DUT version for result db
+[2025-11-25 11:02:07,788] [parts] [STEP] [] Running test case L1234568
+[2025-11-25 11:02:11,186] [linux] [DEBUG] [win_vm] Executing command: cmd /C REG QUERY "HKLM\SOFTWARE\Palo Alto Networks\GlobalProtect" /v Version
+[2025-11-25 11:02:11,192] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: cmd /C REG QUERY "HKLM\SOFTWARE\Palo Alto Networks\GlobalProtect" /v Version
+[2025-11-25 11:02:11,934] [linux] [DEVICEIO] [win_vm] Climiko win_vm Recv: 
+
+
+ERROR: The system was unable to find the specified registry key or value.
+
+[2025-11-25 11:02:11,938] [linux] [WARNING] [win_vm] Command could not be executed as expected: 
+
+ERROR: The system was unable to find the specified registry key or value.
+
+[2025-11-25 11:02:11,942] [win] [DEBUG] [win_vm] gp_client capability discovered on win_vm
+[2025-11-25 11:02:12,010] [linux] [DEBUG] [win_vm] Executing command: C:/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli.exe version
+[2025-11-25 11:02:12,014] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: C:/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli.exe version
+[2025-11-25 11:02:12,220] [linux] [DEVICEIO] [win_vm] Climiko win_vm Recv: 
+25.7.0.4
+
+[2025-11-25 11:02:12,225] [win] [DEBUG] [win_vm] jupiter capability discovered on win_vm
+[2025-11-25 11:02:12,229] [win] [DEBUG] [win_vm] appium capability discovered on win_vm
+[2025-11-25 11:02:12,299] [linux] [DEBUG] [win_vm] Executing command: systeminfo | findstr -ir 'OS|Host Name'
+[2025-11-25 11:02:12,304] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: systeminfo | findstr -ir 'OS|Host Name'
+[2025-11-25 11:02:15,149] [linux] [DEVICEIO] [win_vm] Climiko win_vm Recv: 
+Host Name:                 DESKTOP-7LBOT0O
+OS Name:                   Microsoft Windows 10 Enterprise
+                                 Connection Name: Ethernet0
+
+[2025-11-25 11:02:15,155] [factory] [INFO] [win_vm] Resource 10.124.173.53 of type jupiter running version windows
+[2025-11-25 11:02:15,163] [factory] [DEBUG] [win_vm] List of supported fwk products: ['arche'] corresponding to feature jupiter and version 25.7.0
+[2025-11-25 11:02:15,167] [factory] [INFO] [win_vm] Framework product assigned as 'arche'
+[2025-11-25 11:02:15,198] [partsfwk] [DEBUG] [win_vm] Feature class 'Jupiter' initialized
+[2025-11-25 11:02:15,735] [factory] [INFO] [win_vm] Resource 10.124.173.53 of type windows running version windows
+[2025-11-25 11:02:15,741] [factory] [DEBUG] [win_vm] List of supported fwk products: ['base'] corresponding to feature windows and version windows.0.0
+[2025-11-25 11:02:15,745] [factory] [INFO] [win_vm] Framework product assigned as 'base'
+[2025-11-25 11:02:15,755] [feature] [INFO] [win_vm] Located version 'base' for feature 'windows'
+[2025-11-25 11:02:15,772] [partsfwk] [DEBUG] [win_vm] Feature class 'Windows' initialized
+[2025-11-25 11:02:16,909] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: ls /cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli
+[2025-11-25 11:02:17,079] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: /cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli version
+[2025-11-25 11:02:18,896] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo  | /cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli epm signout
+[2025-11-25 11:02:19,216] [linux] [DEVICEIO] [win_vm] Climiko win_vm Recv: 
+echo  | /cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli epm signout
+Successfully signed out
+0;~
+admin@DESKTOP-7LBOT0O ~
+$ 
+[2025-11-25 11:02:32,666] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo  | /cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli browser internal
+[2025-11-25 11:02:32,943] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: /cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli epm address set paa1127h2.epm.panclouddev.com
+[2025-11-25 11:02:33,242] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: /cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli epm status
+[2025-11-25 11:02:33,505] [linux] [DEVICEIO] [win_vm] Climiko win_vm Recv: 
+/cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli epm status
+EPM Status:                       Down
+Authentication Status:            Enrolled, no access token
+EPM Communication:                -
+Current Time:                     2025-11-24 21:32:33, GMT-0800
+Last EPM Keepalive:               2025-11-24 10:38:55
+Last EPM Token Refresh:           Never
+Access Token Expiry:              Never
+Agent Refresh Token Expiry:       2026-05-23 10:38:31
+EPM Address:                      paa1127h2.epm.panclouddev.com
+Machine ID:                       dbea5151-7960-4e96-aa19-6a9d93d779cc
+Agent ID:                         16c2a26a-104f-eaad-bb99-0e3db40dfec4
+DPA Status:                       Disabled
+
+0;~
+admin@DESKTOP-7LBOT0O ~
+$ 
+[2025-11-25 11:02:33,513] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: /cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli epm status
+[2025-11-25 11:02:33,767] [linux] [DEVICEIO] [win_vm] Climiko win_vm Recv: 
+/cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli epm status
+EPM Status:                       Down
+Authentication Status:            Enrolled, no access token
+EPM Communication:                -
+Current Time:                     2025-11-24 21:32:33, GMT-0800
+Last EPM Keepalive:               2025-11-24 10:38:55
+Last EPM Token Refresh:           Never
+Access Token Expiry:              Never
+Agent Refresh Token Expiry:       2026-05-23 10:38:31
+EPM Address:                      paa1127h2.epm.panclouddev.com
+Machine ID:                       dbea5151-7960-4e96-aa19-6a9d93d779cc
+Agent ID:                         16c2a26a-104f-eaad-bb99-0e3db40dfec4
+DPA Status:                       Disabled
+
+0;~
+admin@DESKTOP-7LBOT0O ~
+$ 
+[2025-11-25 11:02:59,986] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: /cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli epm status
+[2025-11-25 11:03:00,256] [linux] [DEVICEIO] [win_vm] Climiko win_vm Recv: 
+/cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli epm status
+EPM Status:                       Up
+Authentication Status:            Authenticated with access token
+User type:                        Logged on
+Authentication Type:              Saml
+EPM Communication:                WebSocket
+Current Time:                     2025-11-24 21:32:59, GMT-0800
+Last EPM Keepalive:               2025-11-24 21:32:59
+Last EPM Token Refresh:           2025-11-24 21:32:59
+Access Token Expiry:              2025-11-25 02:32:59
+User Refresh Token Expiry:        2025-12-01 21:32:57
+Agent Refresh Token Expiry:       2026-05-23 22:32:58
+EPM Address:                      paa1127h2.epm.panclouddev.com
+Machine ID:                       dbea5151-7960-4e96-aa19-6a9d93d779cc
+Agent ID:                         16c2a26a-104f-eaad-bb99-0e3db40dfec4
+DPA Status:                       Disabled
+
+0;~
+admin@DESKTOP-7LBOT0O ~
+$ 
+[2025-11-25 11:03:00,271] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: mkdir C:\temp
+[2025-11-25 11:03:00,459] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo. > C:\temp\gdrive_test.py
+[2025-11-25 11:03:00,617] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo import requests >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:00,756] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo             import time >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:00,885] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo             from datetime import datetime >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:01,038] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo  >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:01,180] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo             print(f\"[{datetime.now()}] Google Drive API test\") >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:01,357] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo  >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:01,491] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo             # Simulate upload >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:01,622] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo             upload_data = {\"action\": \"upload\", \"file\": \"test.txt\"} >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:01,793] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo             upload_resp = requests.post(\"https://httpbin.org/post\", json=upload_data, timeout=15) >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:01,952] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo             print(f\"Upload: {upload_resp.status_code}\") >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:02,102] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo  >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:02,233] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo             time.sleep(1) >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:02,361] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo  >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:02,461] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo             # Simulate download >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:02,599] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo             download_resp = requests.get(\"https://httpbin.org/json\", timeout=15) >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:02,756] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo             print(f\"Download: {download_resp.status_code}\") >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:02,889] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo  >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:03,007] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo             print(\"API cycle completed\") >> C:\temp\gdrive_test.py
+[2025-11-25 11:03:03,160] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: python -m pip install requests
+[2025-11-25 11:03:03,304] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: python C:\temp\gdrive_test.py > C:\temp\results_gd_0.txt
+[2025-11-25 11:03:03,474] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: python C:\temp\gdrive_test.py > C:\temp\results_gd_1.txt
+[2025-11-25 11:03:03,630] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: python C:\temp\gdrive_test.py > C:\temp\results_gd_2.txt
+[2025-11-25 11:03:03,787] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: python C:\temp\gdrive_test.py > C:\temp\results_gd_3.txt
+[2025-11-25 11:03:03,932] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: python C:\temp\gdrive_test.py > C:\temp\results_gd_4.txt
+[2025-11-25 11:03:04,127] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: python C:\temp\gdrive_test.py > C:\temp\results_gd_5.txt
+[2025-11-25 11:03:04,262] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: python C:\temp\gdrive_test.py > C:\temp\results_gd_6.txt
+[2025-11-25 11:03:04,440] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: python C:\temp\gdrive_test.py > C:\temp\results_gd_7.txt
+[2025-11-25 11:03:04,601] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: python C:\temp\gdrive_test.py > C:\temp\results_gd_8.txt
+[2025-11-25 11:03:04,751] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: python C:\temp\gdrive_test.py > C:\temp\results_gd_9.txt
+[2025-11-25 11:03:04,929] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: python C:\temp\gdrive_test.py > C:\temp\results_gd_10.txt
+[2025-11-25 11:03:05,096] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: python C:\temp\gdrive_test.py > C:\temp\results_gd_11.txt
+[2025-11-25 11:03:05,243] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: python C:\temp\gdrive_test.py > C:\temp\results_gd_12.txt
+[2025-11-25 11:03:05,587] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: python C:\temp\gdrive_test.py > C:\temp\results_gd_13.txt
+[2025-11-25 11:03:05,970] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: python C:\temp\gdrive_test.py > C:\temp\results_gd_14.txt
+[2025-11-25 11:03:06,502] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: copy C:\temp\results_gd_*.txt C:\temp\results_gd.txt
+[2025-11-25 11:03:06,724] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: type C:\temp\results_gd.txt
+[2025-11-25 11:03:06,833] [linux] [DEVICEIO] [win_vm] Climiko win_vm Recv: 
+type C:\temp\results_gd.txt
+-bash: type: C:tempresults_gd.txt: not found
+0;~
+admin@DESKTOP-7LBOT0O ~
+$ 
+[2025-11-25 11:03:06,843] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: /cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli epm status
+[2025-11-25 11:03:07,503] [linux] [DEVICEIO] [win_vm] Climiko win_vm Recv: 
+/cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli epm status
+EPM Status:                       Up
+Authentication Status:            Authenticated with access token
+User type:                        Logged on
+Authentication Type:              Saml
+EPM Communication:                WebSocket
+Current Time:                     2025-11-24 21:33:06, GMT-0800
+Last EPM Keepalive:               2025-11-24 21:33:06
+Last EPM Token Refresh:           2025-11-24 21:32:59
+Access Token Expiry:              2025-11-25 02:32:59
+User Refresh Token Expiry:        2025-12-01 21:32:57
+Agent Refresh Token Expiry:       2026-05-23 22:32:58
+EPM Address:                      paa1127h2.epm.panclouddev.com
+Machine ID:                       dbea5151-7960-4e96-aa19-6a9d93d779cc
+Agent ID:                         16c2a26a-104f-eaad-bb99-0e3db40dfec4
+DPA Status:                       Disabled
+
+0;~
+admin@DESKTOP-7LBOT0O ~
+$ 
+[2025-11-25 11:03:07,514] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo  | /cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli epm signout
+[2025-11-25 11:03:08,354] [linux] [DEVICEIO] [win_vm] Climiko win_vm Recv: 
+echo  | /cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli epm signout
+Successfully signed out
+0;~
+admin@DESKTOP-7LBOT0O ~
+$ 
+[2025-11-25 11:03:15,747] [linux] [DEVICEIO] [win_vm] Climiko win_vm Sent: echo  | /cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli epm signout
+[2025-11-25 11:03:16,112] [linux] [DEVICEIO] [win_vm] Climiko win_vm Recv: 
+echo  | /cygdrive/c/Program\ Files/Palo\ Alto\ Networks/Prisma\ Access\ Agent/PACli epm signout
+Successfully signed out
+0;~
+admin@DESKTOP-7LBOT0O ~
+$ 
+[2025-11-25 11:03:16,124] [parts] [STATUS] [] Test L1234568: PASS - 
+[2025-11-25 11:03:16,126] [parts] [DEBUG] [] Fn: pytest_report_teststatus, when call
+[2025-11-25 11:03:16,136] [parts] [STEP] [] Finished running testcases. Ending run.
